@@ -35,3 +35,4 @@ $ npm config set python /path/to/executable/python2.7
 參考:
 * [Error installing with NPM](https://stackoverflow.com/questions/21365714/nodejs-error-installing-with-npm)
 * [node-gyp](https://github.com/nodejs/node-gyp)
+* [nodejs 分词模块推荐-nodejieba](https://www.zhubenjie.com/article/5b9e5eca980da455392d6a82)
