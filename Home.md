@@ -1,7 +1,7 @@
 Welcome to the itemflow-desktop wiki!
 
 
-## solve install nodejieba problem
+# Solve install nodejieba problem
 You can install with `npm`:
 
 ``` bash
@@ -11,8 +11,6 @@ $ npm install -g node-gyp
 You will also need to install:
 
 ### On Windows
-
-#### Option 1
 
 Install all the required tools and configurations using Microsoft's [windows-build-tools](https://github.com/felixrieseberg/windows-build-tools) using `npm install --global --production windows-build-tools` from an elevated PowerShell or CMD.exe (run as Administrator).
 ### Configuring Python Dependency
@@ -32,7 +30,15 @@ value:
 $ npm config set python /path/to/executable/python2.7
 ```
 
-參考:
+Reference:
 * [Error installing with NPM](https://stackoverflow.com/questions/21365714/nodejs-error-installing-with-npm)
 * [node-gyp](https://github.com/nodejs/node-gyp)
 * [nodejs 分词模块推荐-nodejieba](https://www.zhubenjie.com/article/5b9e5eca980da455392d6a82)
+
+### another problem "A dynamic link library (DLL) initialization routine failed."
+I solved this problem by this advise on Electron page: To ensure your native dependencies are always matched electron version, simply add script "postinstall": "electron-builder install-app-deps" to your package.json.
+
+And then I changed: "postinstall": "electron-builder install-app-deps && npm run lint:fix". Then npm run postinstall.
+
+Reference:
+* [Electron Uncaught Error: A dynamic link library (DLL) initialization routine failed](https://stackoverflow.com/questions/36029955/electron-uncaught-error-a-dynamic-link-library-dll-initialization-routine-fai)
