@@ -1,3 +1,4 @@
+```
 {
   "workbench.startupEditor": "newUntitledFile",
   "terminal.integrated.shell.windows": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
@@ -27,3 +28,5 @@
     }
   }
 }
+
+```
